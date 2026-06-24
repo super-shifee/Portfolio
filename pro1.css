@@ -1,0 +1,325 @@
+ /* CSS RESET & VARIABLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background-color: #faf9f6; /* Ruuda duubaa gara dambalii (cream color) akkuma fakkichaatti */
+    color: #111111;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px;
+    overflow-x: hidden;
+}
+
+/* NAVBAR HEADER */
+header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 70px;
+    margin-top: 10px;
+    
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #ffffff;
+    padding: 6px 10px;
+    border-radius: 50px;
+    border: 1px solid #eaeaea;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+     
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #555555;
+    font-size: 0.88rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    transition: all 0.3s ease;
+}
+
+.navbar a i {
+    font-size: 0.95rem;
+}
+
+/* Nav-icha ammaa hojjetuuf (Active/Home) */
+.navbar a.active {
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 50px;
+}
+
+.navbar a:hover:not(.active) {
+    color: #000000;
+}
+
+/* GIDDUGALA HERO */
+.hero-container {
+    max-width: 1140px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 60px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+/* TEXT STYLING */
+.hero-text {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Status Badge (Available for freelance...) */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: #e4e4e2;
+    color: #3a3a3a;
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    width: fit-content;
+    margin-bottom: 25px;
+    letter-spacing: 0.2px;
+}
+
+.status-badge::before {
+    content: '';
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    background-color: #7a7a7a;
+    border-radius: 50%;
+}
+
+/* Maqaa */
+.hero-text h1 {
+    font-size: 3.8rem;
+    font-weight: 800;
+    line-height: 1.12;
+    margin-bottom: 18px;
+    color: #000000;
+    letter-spacing: -1.5px;
+}
+
+/* Serif Font "Frontend Developer" */
+.hero-text h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.3rem;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 22px;
+    display: flex;
+    align-items: center;
+}
+
+/* Cursor bilbilaxtu (|) barreessituu fakkaattu */
+.cursor {
+    display: inline-block;
+    width: 2px;
+    height: 2.3rem;
+     background-color: #000000;
+    margin-left: 4px;
+    animation: blink 0.8s infinite;
+}
+
+ @keyframes blink {
+    50% { opacity: 0; }
+}
+
+/* Ibsa (Bio) */
+.description {
+    font-size: 0.95rem;
+    color: #555555;
+    line-height: 1.65;
+    margin-bottom: 25px;
+    max-width: 480px;
+    letter-spacing: -0.1px;
+}
+
+/* Meta Details */
+.meta-info {
+    display: flex;
+    gap: 22px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 35px;
+}
+
+.meta-info span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.meta-info i {
+    color: #555555;
+    font-size: 0.9rem;
+}
+
+/* Button-oota */
+.cta-buttons {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 26px;
+    border-radius: 8px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.btn-black {
+    background-color: #000000;
+    color: #ffffff;
+    border: 1px solid #000000;
+}
+
+.btn-black:hover {
+    background-color: #222222;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #000000;
+    border: 1px solid #b5b5b5;
+}
+
+.btn-outline:hover {
+    background-color: #eaeaea;
+}
+
+/* Sarara Horizontal Rule */
+hr {
+    border: none;
+    border-top: 1px solid #e2e2e0;
+    margin-bottom: 30px;
+    width: 100%;
+    max-width: 530px;
+}
+/* Social Media */
+.social-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.88rem;
+    color: #555555;
+    font-weight: 600;
+}
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+}
+
+.social-icons a {
+    color: #000000;
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.social-icons a:hover {
+    color: #666666;
+    transform: translateY(-2px);
+}
+
+/* MIRGA (FAKKII WRAPPER) */
+.hero-image-wrapper {
+    display: flex;
+    justify-content:  flex-end;
+    align-items: center;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 440px;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* RESPONSIVE LAYOUT (BILBILA FI TABLETI-AAF) */
+@media (max-width: 900px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        text-align: center;
+    }
+
+    header {
+        margin-bottom: 40px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        border-radius: 24px;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .navbar a {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+    }
+
+    .status-badge, .meta-info, .cta-buttons, .social-section {
+        justify-content: center;
+        align-self: center;
+    }
+
+    .hero-text h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-text h2 {
+        font-size: 1.9rem;
+        justify-content: center;
+    }
+
+    .cursor {
+        height: 1.9rem;
+    }
+
+    .hero-image-wrapper {
+        justify-content: center;
+    }
+
+    hr {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
